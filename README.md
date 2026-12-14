@@ -21,7 +21,7 @@ Final web project, Software Engineering studies (2025). The interface is in Hebr
 
 **Server**
 - REST API with Express: `/products`, `/categories`, `/orders`, `/users`, `/wishCards`, `/login`
-- Input validation with Joi on every create/update request
+- Input validation with Joi (users, categories, orders, wish cards)
 - Auto-incrementing numeric codes for entities (custom middleware)
 - Central error handling and 404 middleware
 
