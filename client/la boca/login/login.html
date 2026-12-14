@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preload" as="image" href="דף רקע פורח.png">
+    <link rel="stylesheet" href="login.css">
+    <script src="./login.js" defer></script>
+    <title>דף כניסה</title>
+</head>
+<body>
+    <div class="container">
+        <img src="לוגו בקטן.png" alt="לוגו המשתלה" class="logo">
+        <form>
+            <label for="username">שם משתמש</label>
+            <input type="text" id="username" name="username" required>
+
+            <label for="password">סיסמה</label>
+            <input type="password" id="password" name="password" required>
+        </form>
+        <div class="button-container">
+            <button id="mannager" type="button">כניסת מנהל</button>
+            <button id="customer" type="button">כניסת לקוח</button>
+        </div>
+        
+        <div class="register-link-container">
+            <div class="register-text">עדיין אין לך חשבון?</div>
+            <a class="register-link" id="newClient">הירשם עכשיו</a>
+        </div>
+    </div>
+
+    <form id="form">
+        <h3>הרשמה למשתלה</h3>
+        <input type="text" id="clientName" placeholder="שם הלקוח" required />
+        <input type="email" id="clientEmail" placeholder="אימייל" required />
+        <input type="tel" id="clientPhone" placeholder="טלפון" required />
+        <input type="password" id="clientPassword" placeholder="סיסמה (לפחות 8 תווים)" required minlength="8" />
+        <div class="form-buttons">
+            <button type="submit" class="submit-btn">הוסף ✅</button>
+            <button type="button" class="cancel-btn" id="cancelBtn">ביטול ❌</button>
+        </div>
+    </form>
+</body>
+</html>

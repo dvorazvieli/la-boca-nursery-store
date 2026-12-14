@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ניהול הזמנות - משתלה</title>
+  <link rel="stylesheet" href="../product/products.css" />
+  <link rel="stylesheet" href="order.css" />
+</head>
+<body>
+  <main>
+    <!-- אזור ניהול הזמנות -->
+    <section id="orders-section" class="tab-content active">
+      
+      <!-- סינון והצגה -->
+      <div class="filter-wrapper">
+        <input type="text" id="searchCustomer" placeholder="🔍 חפש לפי שם לקוח / מספר הזמנה / קוד לקוח..." />
+        <select id="filterStatus">
+          <option value="ממתינה">ממתינה</option>
+          <option value="נשלחה">נשלחה</option>
+          <option value="">הכל</option>
+        </select>
+      </div>
+
+      <!-- טבלת הזמנות -->
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>מספר הזמנה</th>
+              <th>קוד לקוח</th>
+              <th>שם לקוח</th>
+              <th>כתובת משלוח</th>
+              <th>תאריך</th>
+              <th>סטטוס</th>
+              <th>סכום</th>
+              <th>פעולות</th>
+            </tr>
+          </thead>
+          <tbody id="orders-table-body">
+            <!-- שורות ההזמנות -->
+          </tbody>
+        </table>
+      </div>
+
+      <!-- מודל פרטי הזמנה -->
+    <div id="orderModal" class="modal">
+      <div class="modal-content">
+      <span class="close">&times;</span>
+       <div id="modalOrderDetails">
+      <!-- כאן יוזרם תוכן פרטי ההזמנה מה-JS -->
+    </div>
+  </div>
+</div>
+
+    </section>
+  </main>
+
+  <script src="order.js"></script>
+</body>
+</html>

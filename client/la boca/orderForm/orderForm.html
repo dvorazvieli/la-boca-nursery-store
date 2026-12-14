@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>טופס הזמנה</title>
+  <link rel="stylesheet" href="orderForm.css">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+</head>
+<body>
+  <header>
+    <div class="logo-container">
+      <img class="logo" src="../לוגו בקטן.png" alt="לוגו" />
+    </div>
+    <div class="title-container">
+      <h1>טופס הזמנה</h1>
+      <button class="icon-btn" onclick="goBackToStore()">
+          <span class="material-icons">arrow_forward</span>
+          חזרה לחנות
+      </button>
+    </div>
+    <div class="spacer"></div>
+  </header>
+
+  <main>
+    <section class="cart-summary">
+      <h2>המוצרים שבחרת</h2>
+      <ul id="cartList"></ul>
+
+      <div class="cart-total">
+        <span>סה"כ לתשלום:</span>
+        <span id="totalPrice" class="total-amount">₪0</span>
+      </div> 
+    </section>
+
+    <section class="order-form">
+      <h2>פרטי הלקוח</h2>
+      <form id="orderForm">
+        <label>שם מלא:
+          <input type="text" name="fullname" required>
+        </label>
+        <label>טלפון:
+          <input type="tel" name="phone" required>
+        </label>
+        <label>אימייל:
+          <input type="email" name="email" required>
+        </label>
+        <label>כתובת למשלוח:
+          <input type="text" name="address" required>
+        </label>
+        <button type="submit">
+          <span class="material-icons">send</span> שלח הזמנה
+        </button>        
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p dir="ltr">&copy; 2025 La Boca</p>
+  </footer>
+
+  <script src="orderForm.js"></script>
+</body>
+<!-- Success Modal -->
+<div class="modal-overlay" id="successModal">
+  <div class="success-modal">
+    <!-- Overlay לבהירות -->
+    <div class="modal-overlay-inner"></div>
+    
+    <!-- Decorative hearts -->
+    <div class="heart-decoration heart-1">💕</div>
+    <div class="heart-decoration heart-2">💖</div>
+    <div class="heart-decoration heart-3">💖</div>
+    <div class="heart-decoration heart-4">💝</div>
+    
+    <div class="modal-content">
+      <div class="modal-logo" id="modalLogo">
+        <img src="../לוגו בקטן.png" alt="La Boca"> 
+      </div>
+      
+      <!-- <div class="success-icon">🌸</div> -->
+      
+      <h2 class="modal-title">ההזמנה נשלחה בהצלחה!</h2>
+      <p class="modal-subtitle">תודה שבחרת LA BOCA 💕</p>
+      
+      <div class="order-details">
+        <div class="order-row">
+          <span class="order-label">שם מלא:</span>
+          <span class="order-value" id="modalCustomerName">-</span>
+        </div>
+        <div class="order-row">
+          <span class="order-label">מספר הזמנה:</span>
+          <span class="order-number" id="modalOrderNumber">-</span>
+        </div>
+        <div class="order-row">
+          <span class="order-label">סכום כולל:</span>
+          <span class="order-value" id="modalTotalAmount">-</span>
+        </div>
+      </div>
+      
+      <button class="modal-button" onclick="closeSuccessModal()">
+        חזרה לחנות ←
+      </button>
+    </div>
+  </div>
+</div>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Boca - חנות</title>
+  <link rel="stylesheet" href="store.css">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+</head>
+<body>
+  <header>
+    <div class="cart-btn" onclick="goToOrder()">
+      <span class="material-icons">shopping_cart</span>
+      <span id="cartCount">0</span>
+    </div>
+  
+    <div class="title-container">
+      <h1>המוצרים שלנו 🌿</h1>
+    </div>
+  </header>  
+
+  <!-- טאבים לקטגוריות -->
+  <nav class="categories" id="categoriesTabs"></nav>
+
+  <!-- אזור מוצרים -->
+  <main id="productsContainer" class="products-grid"></main>
+
+  <footer>
+    <p dir="ltr">&copy; 2025 La Boca</p>
+  </footer>
+
+  <script src="store.js"></script>
+</body>
+</html>

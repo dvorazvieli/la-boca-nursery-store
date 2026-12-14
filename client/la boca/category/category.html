@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ניהול קטגוריות - משתלה</title>
+  <link rel="stylesheet" href="../product/products.css" />
+   <script src="category.js" defer></script>
+</head>
+<body>
+  
+  <main>
+    <div class="add-product-wrapper">
+      <button id="toggleFormBtn">➕ הוסף קטגוריה חדשה</button>
+      <form id="addProductForm" style="display: none;">
+        <input type="text" id="categoryName" placeholder="שם הקטגוריה" required />
+        <button type="submit">✅ הוסף</button>
+      </form>
+      <form id="editCategoryForm" style="display:none;">
+        <input type="hidden" id="editCategoryId" />
+        <input type="text" id="editCategoryName" placeholder="שם הקטגוריה" required />
+        <div class="btn-group">
+          <button type="submit" class="save-btn">💾 שמור</button>
+          <button type="button" id="cancelEditBtn" class="cancel-btn">❌ בטל</button>
+        </div>
+      </form>
+          
+    </div>
+
+    <section class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>שם הקטגוריה</th>
+            <th>פעולות</th>
+          </tr>
+        </thead>
+        <tbody id="category-table-body"></tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>

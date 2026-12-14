@@ -1,0 +1,187 @@
+body, html {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-image: url('דף רקע פורח.png'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background-color: rgba(255, 255, 255, 255);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    width: 300px;
+    text-align: center;
+    min-width: 220px;
+}
+
+.logo {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin: 10px 0 5px;
+    color: darkolivegreen;
+    text-align: right;
+}
+
+input {
+    width: calc(100% - 24px);
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.button-container {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+button {
+    width: 48%;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background-color: #859670;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    opacity: 0.5;
+}
+
+.register-link-container {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid #ddd;
+}
+
+.register-text {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.register-link {
+    color: #859670;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: color 0.3s;
+    cursor: pointer;
+}
+
+.register-link:hover {
+    color: #6b7a59;
+    text-decoration: underline;
+}
+
+#form {
+    position: fixed;
+    top: 50%; 
+    left: 50%; 
+    transform: translate(-50%, -50%);
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+    display: none;
+    min-width: 200px;
+}
+
+#form input {
+    width: calc(100% - 24px);
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+#form h3 {
+    color: #859670;
+    margin-top: 0;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.form-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.form-buttons button {
+    width: 50%;
+    padding: 12px;
+    background-color: white;
+    border: 2px solid #859670;
+}
+
+.submit-btn {
+    color: #859670;
+}
+
+.submit-btn:hover {
+    background-color: #859670;
+    color: white;
+}
+
+.cancel-btn {
+    color: #859670;
+    border-color: #859670;
+}
+
+.cancel-btn:hover {
+    background-color: #859670;
+    color: white;
+}
+
+.container.hidden {
+    display: none; 
+}
+
+@media (max-width: 768px) {
+    .container {
+        width: 60%; 
+        padding: 20px; 
+    }
+    button {
+        width: 48%;
+    }
+    input {
+        font-size: 14px; 
+    }
+}
+
+@media (max-width: 375px) {
+    .container {
+        width: 65%; 
+        padding: 15px;
+    }
+    button {
+        width: 100%; 
+        margin-bottom: 10px; 
+    }
+    input {
+        font-size: 12px;
+    }
+}

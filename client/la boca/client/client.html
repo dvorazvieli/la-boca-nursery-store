@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ניהול לקוחות - משתלה</title>
+  <link rel="stylesheet" href="../product/products.css" />
+</head>
+<body>
+
+  <main>
+    <div class="add-product-wrapper">
+      <button id="toggleFormBtn">➕ הוסף לקוח חדש</button>
+
+      <!-- טופס הוספת לקוח -->
+      <form id="addProductForm" style="display: none;">
+        <input type="text" id="clientName" placeholder="שם הלקוח" required />
+        <input type="email" id="clientEmail" placeholder="אימייל" required />
+        <input type="tel" id="clientPhone" placeholder="טלפון" required />
+        <input type="password" id="clientPassword" placeholder="סיסמה (לפחות 8 תווים)" required minlength="8" />
+        <button type="submit">✅ הוסף</button>
+      </form>
+
+      <!-- טופס עריכת לקוח -->
+      <form id="editClientForm" style="display:none; flex-direction:column; gap:10px; margin:20px 0;">
+        <h3>עריכת לקוח</h3>
+        <input type="hidden" id="editClientId" />
+        <label>
+          שם:
+          <input type="text" id="editClientName" required />
+        </label>
+        <label>
+          אימייל:
+          <input type="email" id="editClientEmail" required />
+        </label>
+        <label>
+          טלפון:
+          <input type="tel" id="editClientPhone" required />
+        </label>
+        <!-- בשלב ראשון לא נערוך סיסמה -->
+        <div class="btn-group">
+          <button type="submit" class="save-btn">💾 שמור</button>
+          <button type="button" id="cancelEditBtn" class="cancel-btn">❌ בטל</button>
+        </div>
+      </form>
+    </div>
+
+    <!-- טבלת הלקוחות -->
+    <section class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>שם</th>
+            <th>אימייל</th>
+            <th>טלפון</th>
+            <th>פעולות</th>
+          </tr>
+        </thead>
+        <tbody id="client-table-body">
+          <!-- שורות הלקוחות יוכנסו כאן -->
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="client.js"></script>
+</body>
+</html>

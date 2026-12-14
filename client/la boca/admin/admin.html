@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>מערכת ניהול משתלה</title>
+  <link rel="stylesheet" href="../product/products.css" />
+  <link rel="stylesheet" href="admin.css" />
+  <!-- Google Material Icons -->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+</head>
+<body>
+  <header>
+    <div class="logo-container">
+      <img class="logo" src="../לוגו בקטן.png" alt="לוגו" />
+    </div>
+    <div class="title-container">
+      <h1>מערכת ניהול משתלה</h1>
+    </div>
+    <div class="spacer"></div>
+    
+  </header>
+
+  <nav class="tab-container">
+    <div class="tab active" data-url="../product/products.html">
+      <span class="material-icons">local_florist</span>
+      מוצרים
+    </div>
+    <div class="tab" data-url="../category/category.html">
+      <span class="material-icons">category</span>
+      קטגוריות
+    </div>
+    <div class="tab" data-url="../client/client.html">
+        <span class="material-icons">people</span>
+        לקוחות
+      </div>
+    <div class="tab" data-url="../orders/order.html">
+      <span class="material-icons">shopping_cart</span>
+      הזמנות
+    </div>
+  </nav>
+
+  <main class="iframe-wrapper">
+    <iframe id="contentFrame" src="../product/products.html"></iframe>
+  </main>
+
+  <footer>
+    <p dir="ltr">&copy; 2025 La Boca</p>
+  </footer>
+  <script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ניהול מוצרים - משתלה</title>
+  <link rel="stylesheet" href="products.css">
+</head>
+<body>
+  <main>
+    <div class="add-product-wrapper">
+      <button id="toggleFormBtn">➕ הוסף מוצר חדש</button>
+  
+      <form id="addProductForm" style="display: none;">
+        <input type="file" id="image" name="image" required>
+        <input type="text" id="name" name="name" placeholder="שם המוצר" required>
+        <input type="number" id="cost" name="cost" placeholder="מחיר" min="0" required>
+        <input type="text" id="category" name="category" placeholder="קטגוריה" required>
+        <input type="number" id="stock" name="stock" placeholder="כמות במלאי" min="0" step="1" required>
+        <button type="submit">✅ הוסף</button>
+      </form>
+
+      <!-- טופס עריכה מועבר לכאן -->
+      <form id="editProductForm" style="display:none;">
+        <input type="hidden" id="editProductId" />
+        <div id="currentImagePreview"></div>
+        <input type="file" id="editProductImage" name="image">
+        <input type="text" id="editProductName" name="name" placeholder="שם המוצר" required />
+        <input type="number" id="editProductCost" name="cost" placeholder="מחיר" min="0" required>
+        <input type="text" id="editProductCategory" name="category" placeholder="קטגוריה" required>
+        <input type="number" id="editProductStock" name="stock" placeholder="כמות במלאי" min="0" step="1" required>
+        <div class="btn-group">
+          <button type="submit" class="save-btn">💾 שמור</button>
+          <button type="button" id="cancelEditBtn" class="cancel-btn">❌ בטל</button>
+        </div>
+      </form>
+    </div>
+    <section class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>תמונה</th>
+            <th>שם</th>
+            <th>מחיר</th>
+            <th>קטגוריה</th>
+            <th>כמות במלאי</th>
+            <th>פעולות</th> 
+          </tr>
+        </thead>
+        <tbody id="product-table-body">
+        </tbody>
+      </table>
+    </section>
+  </main>
+  <script src="products.js"></script>
+</body>
+</html>
