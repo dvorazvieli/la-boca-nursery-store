@@ -4,6 +4,8 @@ A full-stack web store for a plant nursery: customers browse plants by category,
 
 Final web project, Software Engineering studies (2025). The interface is in Hebrew (RTL).
 
+> **Two versions of the same system.** I first built La Boca as a Windows desktop app in C# and WPF (high-school Bagrut project, 2024): [la-boca-nursery-desktop](https://github.com/dvorazvieli/la-boca-nursery-desktop). Two years later I rebuilt it from scratch as this full-stack web store, with a REST API, MongoDB and JWT authentication.
+
 ![Store](screenshots/store.png)
 
 ## Features
